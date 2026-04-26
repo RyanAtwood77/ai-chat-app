@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Chat</title>
+</head>
+<body>
+<h1>AIに質問する</h1>
+<form action="/hello" method="post">
+    <input type="text" name="question" placeholder="質問を入力" size="50">
+    <button type="submit">送信</button>
+</form>
+<div th:if="${answer}">
+    <h2>回答：</h2>
+    <p th:text="${answer}"></p>
+</div>
+</body>
+</html>
